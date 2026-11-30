@@ -1,0 +1,4 @@
+# EgisTec EH576 fingerprint sensor (1c7a:0576)
+# Grants the locally logged-in user read/write access to the device node so the
+# userspace driver runs without root. TAG+="uaccess" is handled by systemd-logind.
+SUBSYSTEM=="usb", ATTR{idVendor}=="1c7a", ATTR{idProduct}=="0576", MODE="0660", GROUP="plugdev", TAG+="uaccess"
