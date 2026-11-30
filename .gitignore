@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Native build output
+build/
+*.o
+*.so
+
+# Captured biometric data -- NEVER commit these
+dataset/
+templates/
+*.bin
+*.png
+me.json
+fingerprint.json
+
+# Windows vendor driver files (not redistributable)
+*.dll
+*.signed.dll
+sgx_white_list_cert.bin
+WireSharklog.txt
